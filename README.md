@@ -2,6 +2,8 @@
 
 ## Overview
 
+This project addresses the pressing need for energy optimization in smart homes through predictive analytics and machine learning, focusing on extensive smart home energy data, including appliance consumption and weather conditions, to create a sophisticated optimization model.
+
 ## Technologies & Concepts Used
 
 LightGBM
